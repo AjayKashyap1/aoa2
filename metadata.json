@@ -1,0 +1,8 @@
+
+{
+  "name": "Blinkit Seller Settlement Calculator",
+  "description": "A high-precision calculator for Blinkit sellers to estimate fees, commissions, and final settlement prices based on selling price and product dimensions.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
